@@ -1,16 +1,16 @@
-# Geldzaehler Android-App
+# Counter Android App
 
-Die Capacitor-App verwendet ausschließlich lokale Dateien aus `www`. Schriftarten, Styles, JavaScript und HTML werden in der APK ausgeliefert; für den Betrieb ist keine Internetverbindung erforderlich.
+Counter is a Capacitor app that uses only local files from `www`. Fonts, styles, JavaScript, and HTML are bundled in the APK, so no internet connection is required at runtime.
 
-## Debug-APK bauen
+## Build the debug APK
 
-Vor dem ersten Build müssen JDK 21 und Android SDK 37 mit Build-Tools 37.0.0 installiert sein. Danach im Projektordner ausführen:
+Before the first build, install JDK 21 and Android SDK 37 with Build Tools 37.0.0. Then run this command from the project folder:
 
 ```powershell
 npm run apk:debug
 ```
 
-Der Befehl synchronisiert die aktuellen Dateien aus `www` nach Android und baut anschließend die Debug-APK. Die erzeugte Datei liegt unter:
+The command synchronizes the current files from `www` to Android and builds the debug APK. The generated file is located at:
 
 ```text
 android\app\build\outputs\apk\debug\app-debug.apk
@@ -18,12 +18,19 @@ android\app\build\outputs\apk\debug\app-debug.apk
 
 ## GitHub
 
-Änderungen können mit Git auf `main` übertragen werden:
+Push changes to `main` with Git:
 
 ```powershell
 git add .
-git commit -m "Beschreibung der Änderung"
+git commit -m "Describe the change"
 git push
 ```
 
-Jeder Push auf `main` startet GitHub Actions und erzeugt dort die Debug-APK als Workflow-Artefakt.
+Every push to `main` starts GitHub Actions and creates a debug APK as a workflow artifact.
+
+To publish a GitHub Release with an attached APK, create and push a version tag:
+
+```powershell
+git tag v1.0.1
+git push origin v1.0.1
+```
