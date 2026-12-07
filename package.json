@@ -1,0 +1,19 @@
+{
+  "name": "counter",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "android:sync": "npx cap sync android",
+    "apk:debug": "npm run android:sync && node scripts/build-apk.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@capacitor/android": "^9.1.1",
+    "@capacitor/cli": "^9.1.1",
+    "@capacitor/core": "^9.1.1"
+  }
+}

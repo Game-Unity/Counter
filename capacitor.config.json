@@ -1,0 +1,9 @@
+{
+  "appId": "de.gameunity.geldzaehler",
+  "appName": "Counter",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#e3effc"
+  }
+}
